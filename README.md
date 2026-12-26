@@ -1,21 +1,20 @@
-# Homebrew tap for Rust Commander
+# hbbio Homebrew tap
 
-[Rust Commander](https://github.com/hbbio/rc) is a dual-pane terminal file manager with Midnight Commander key bindings. When another program creates a file, the directory listing updates while you work.
+This tap distributes public projects maintained by hbbio. Only add a formula when its source, documentation and releases are public. Keep private projects in a separate private repository.
 
-## Install from source
+## Install Rust Commander
 
-Use a GitHub account with read access to this tap. If you use SSH with GitHub, run the following commands.
+[Rust Commander](https://github.com/hbbio/rc) is a dual-pane terminal file manager with Midnight Commander key bindings. When a build creates a file, the directory listing updates while you work.
 
 ```sh
-brew tap hbbio/tap git@github.com:hbbio/homebrew-tap.git
 brew install hbbio/tap/rust-commander
 brew test hbbio/tap/rust-commander
 rust-commander
 ```
 
-For HTTPS, use `brew tap hbbio/tap https://github.com/hbbio/homebrew-tap.git` with your Git credential manager. The formula builds the pinned release with Rust and checks the source checksum. The first build takes a few minutes.
+The formula builds the tagged source with Rust and checks the source archive checksum. The first build takes a few minutes. The installation test passed on Apple Silicon with macOS 27.3.
 
-The tap installs `rust-commander` so it can coexist with the Plan 9 shell named `rc`. The program still identifies itself as `rc` in help and version output. It uses your existing rc settings.
+The tap installs `rust-commander` so it can coexist with the Plan 9 shell named `rc`. The program identifies itself as `rc` in help and version output. It uses your existing rc settings.
 
 ## Update or remove
 
